@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MODULE 1 – L'EMBAUCHE · Cas AFRITECH | France</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold-dark:    #8B6914;
+    --gold-main:    #C9A227;
+    --gold-mid:     #D4B040;
+    --gold-light:   #E8C96A;
+    --gold-pale:    #F5E6B8;
+    --gold-bg:      #FBF3DC;
+    --parchment:    #F7EDD5;
+    --parchment-dk: #EDD9A3;
+    --white:        #FFFFFF;
+    --off-white:    #FBF6EC;
+    --text-dark:    #2C1E04;
+    --text-mid:     #5A3E10;
+    --text-light:   #7A5C28;
+    --grey-border:  #D8C898;
+    --red-alert:    #B83232;
+    --blue-link:    #1A4A7A;
+    --green-ok:     #2E6B3E;
+    --blue-info:    #1C3E6E;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: linear-gradient(150deg, #8B6914 0%, #C9A227 40%, #F5E6B8 100%);
+    color: var(--text-dark);
+    font-size: 13px;
+    line-height: 1.55;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  /* ─── PAGE ─── */
+  .page {
+    max-width: 920px;
+    margin: 0 auto;
+    background: var(--gold-bg);
+    border-radius: 10px;
+    box-shadow: 0 8px 40px rgba(139,105,20,0.22);
+    overflow: hidden;
+  }
+
+  /* ─── HEADER ─── */
+  .header {
+    background: linear-gradient(135deg, #7A5210 0%, #C9A227 50%, #8B6914 100%);
+    padding: 28px 36px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -30px; right: -30px;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+
+  .module-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    color: rgba(255,255,255,0.82);
+    font-weight: 700;
+    margin-bottom: 4px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .header-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 900;
+    color: #FFFFFF;
+    line-height: 1.1;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  }
+
+  .header-title-en {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.7);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 5px;
+  }
+
+  .header-title-ar {
+    font-size: 15px;
+    color: rgba(255,255,255,0.6);
+    margin-top: 4px;
+  }
+
+  .header-subtitle {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 4px;
+    font-style: italic;
+  }
+
+  .lang-row {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 14px;
+  }
+
+  .lang-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 20px;
+    padding: 4px 12px;
+    color: white;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+
+  .header-bar {
+    height: 3px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent);
+    margin-top: 18px;
+  }
+
+  /* ─── SCENARIO BANNER ─── */
+  .scenario-banner {
+    background: var(--text-dark);
+    padding: 11px 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .scenario-icon {
+    width: 30px; height: 30px;
+    background: var(--gold-main);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+
+  .scenario-text {
+    color: rgba(255,255,255,0.78);
+    font-size: 11.5px;
+    line-height: 1.4;
+  }
+
+  .scenario-text strong {
+    color: var(--gold-pale);
+    font-size: 12.5px;
+  }
+
+  /* ─── CONTENT ─── */
+  .content {
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: linear-gradient(180deg, var(--gold-bg) 0%, var(--off-white) 100%);
+  }
+
+  /* ─── 4 KEY POINTS GRID (reproducing image's Points Clés block) ─── */
+  .key-points-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border: 1px solid var(--parchment-dk);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(139,105,20,0.08);
+  }
+
+  .kp-header {
+    grid-column: 1 / -1;
+    background: linear-gradient(90deg, var(--gold-dark), var(--gold-main));
+    padding: 10px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .kp-header-label {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+  }
+
+  .kp-header-label-ar {
+    font-size: 13px;
+    color: rgba(255,255,255,0.75);
+  }
+
+  .kp-item {
+    background: var(--white);
+    padding: 12px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    border-right: 1px solid var(--parchment-dk);
+    border-bottom: 1px solid var(--parchment-dk);
+  }
+
+  .kp-item:nth-child(odd) { border-right: 1px solid var(--parchment-dk); }
+  .kp-item:nth-child(even) { border-right: none; }
+  .kp-item:nth-last-child(-n+2) { border-bottom: none; }
+
+  .kp-icon {
+    width: 30px; height: 30px;
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+    background: var(--gold-pale);
+  }
+
+  .kp-text {}
+
+  .kp-label {
+    font-family: 'Playfair Display', serif;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--gold-dark);
+    margin-bottom: 1px;
+  }
+
+  .kp-sub {
+    font-size: 10.5px;
+    color: var(--text-light);
+    font-style: italic;
+    line-height: 1.3;
+  }
+
+  .kp-sub-ar {
+    font-size: 10px;
+    color: var(--gold-main);
+    margin-top: 2px;
+    display: block;
+  }
+
+  /* ─── INTRO BLOCKS (Déterminer + Formaliser) ─── */
+  .intro-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .intro-card {
+    background: var(--white);
+    border: 1px solid var(--parchment-dk);
+    border-radius: 10px;
+    padding: 14px 16px;
+    border-top: 3px solid var(--gold-main);
+    box-shadow: 0 2px 6px rgba(139,105,20,0.06);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .intro-card-icon {
+    font-size: 24px;
+    flex-shrink: 0;
+  }
+
+  .intro-card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--gold-dark);
+    margin-bottom: 2px;
+  }
+
+  .intro-card-sub {
+    font-size: 11px;
+    color: var(--text-light);
+    font-style: italic;
+  }
+
+  .intro-card-ar {
+    font-size: 11px;
+    color: var(--gold-main);
+    font-weight: 600;
+    margin-top: 3px;
+    display: block;
+  }
+
+  /* ─── SECTION HEADERS ─── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--gold-light);
+  }
+
+  .section-number {
+    background: var(--gold-main);
+    color: var(--text-dark);
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 13px;
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .section-number.alert-num { background: var(--red-alert); color: white; }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--gold-dark);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .section-title.alert-title { color: var(--red-alert); }
+
+  /* ─── ANSWER BOX ─── */
+  .answer-box {
+    background: linear-gradient(135deg, #1C3E6E 0%, #2A5A9E 100%);
+    border-radius: 10px;
+    padding: 18px 22px;
+    border-left: 5px solid var(--gold-light);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .answer-box::after {
+    content: '§';
+    position: absolute;
+    right: 16px; top: 6px;
+    font-size: 70px;
+    color: rgba(255,255,255,0.04);
+    font-family: 'Playfair Display', serif;
+  }
+
+  .answer-verdict {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+
+  .answer-box p {
+    color: rgba(255,255,255,0.88);
+    font-size: 12.5px;
+    line-height: 1.65;
+  }
+
+  .answer-box strong { color: var(--gold-light); }
+
+  .risk-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--red-alert);
+    color: white;
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  /* ─── ANALYSIS GRID ─── */
+  .analysis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+  }
+
+  .analysis-card {
+    background: var(--white);
+    border: 1px solid var(--parchment-dk);
+    border-radius: 10px;
+    padding: 15px 16px;
+    border-left: 4px solid var(--gold-mid);
+    box-shadow: 0 2px 8px rgba(139,105,20,0.06);
+  }
+
+  .analysis-card.danger { border-left-color: var(--red-alert); }
+  .analysis-card.info   { border-left-color: var(--blue-info); }
+  .analysis-card.ok     { border-left-color: var(--green-ok); }
+
+  .card-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 900;
+    color: var(--gold-pale);
+    line-height: 1;
+    margin-bottom: 3px;
+  }
+
+  .analysis-card.danger .card-num { color: #E8A0A0; }
+  .analysis-card.info   .card-num { color: #A0C0E8; }
+  .analysis-card.ok     .card-num { color: #A0D8B0; }
+
+  .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--gold-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--gold-bg);
+  }
+
+  .analysis-card.danger .card-title { color: var(--red-alert); }
+  .analysis-card.info   .card-title { color: var(--blue-info); }
+  .analysis-card.ok     .card-title { color: var(--green-ok); }
+
+  .card-body {
+    font-size: 11.5px;
+    color: var(--text-mid);
+    line-height: 1.55;
+  }
+
+  .cite-tag {
+    display: inline-block;
+    background: var(--gold-bg);
+    border: 1px solid var(--gold-light);
+    border-radius: 3px;
+    padding: 2px 6px;
+    font-size: 9.5px;
+    color: var(--gold-dark);
+    font-weight: 600;
+    font-style: italic;
+    margin-top: 6px;
+  }
+
+  .analysis-card.danger .cite-tag { background:#FFF0F0; border-color:#E8A0A0; color:#7A1010; }
+  .analysis-card.info   .cite-tag { background:#F0F4FF; border-color:#A0C0E8; color:#1A3A7A; }
+  .analysis-card.ok     .cite-tag { background:#F0FFF4; border-color:#A0D8B0; color:#1E4A2A; }
+
+  /* ─── LEGAL TABLE ─── */
+  .legal-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(139,105,20,0.08);
+  }
+
+  .legal-table thead tr {
+    background: linear-gradient(90deg, var(--gold-dark), var(--gold-main));
+    color: white;
+  }
+
+  .legal-table thead th {
+    padding: 10px 13px;
+    text-align: left;
+    font-family: 'Playfair Display', serif;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .legal-table tbody tr:nth-child(even) { background: var(--gold-bg); }
+  .legal-table tbody tr:nth-child(odd)  { background: var(--white); }
+
+  .legal-table tbody td {
+    padding: 9px 13px;
+    vertical-align: top;
+    border-bottom: 1px solid var(--gold-pale);
+    line-height: 1.45;
+    color: var(--text-mid);
+  }
+
+  .source-cell {
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 700;
+    color: var(--gold-dark);
+    font-size: 10.5px;
+    white-space: nowrap;
+  }
+
+  .link-btn {
+    display: inline-block;
+    background: var(--gold-main);
+    color: var(--text-dark);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 9px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 4px;
+  }
+
+  /* ─── PRACTICAL GRID ─── */
+  .practical-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .practical-card {
+    border-radius: 10px;
+    padding: 16px;
+    border: 1px solid;
+  }
+
+  .practical-card.primary {
+    background: linear-gradient(135deg, var(--gold-dark) 0%, #5A3E10 100%);
+    border-color: var(--gold-main);
+  }
+
+  .practical-card.secondary {
+    background: var(--parchment);
+    border-color: var(--parchment-dk);
+  }
+
+  .pcard-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid;
+  }
+
+  .practical-card.primary .pcard-header { border-color: rgba(255,255,255,0.18); }
+  .practical-card.secondary .pcard-header { border-color: var(--parchment-dk); }
+
+  .pcard-icon {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; flex-shrink: 0;
+  }
+
+  .practical-card.primary .pcard-icon { background: rgba(255,255,255,0.15); }
+  .practical-card.secondary .pcard-icon { background: var(--gold-pale); }
+
+  .pcard-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+
+  .practical-card.primary .pcard-title { color: var(--gold-pale); }
+  .practical-card.secondary .pcard-title { color: var(--gold-dark); }
+
+  .action-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 11.5px;
+    line-height: 1.45;
+  }
+
+  .action-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 5px;
+  }
+
+  .practical-card.primary .action-dot { background: var(--gold-light); }
+  .practical-card.secondary .action-dot { background: var(--gold-main); }
+
+  .practical-card.primary .action-item { color: rgba(255,255,255,0.84); }
+  .practical-card.secondary .action-item { color: var(--text-mid); }
+
+  /* ─── ATTENTION GRID ─── */
+  .attention-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .attention-card {
+    border-radius: 8px;
+    padding: 13px 15px;
+    border-left: 4px solid;
+  }
+
+  .attention-card.danger  { background: #FFF8F8; border-color: var(--red-alert); }
+  .attention-card.warning { background: #FFF8F0; border-color: var(--gold-main); }
+
+  .attention-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+
+  .attention-card.danger  .attention-title { color: var(--red-alert); }
+  .attention-card.warning .attention-title { color: var(--gold-dark); }
+
+  .attention-card p { font-size: 11px; color: var(--text-mid); line-height: 1.5; }
+
+  .attention-card .cite {
+    font-size: 9.5px;
+    font-style: italic;
+    color: var(--blue-link);
+    margin-top: 4px;
+    display: inline-block;
+  }
+
+  /* ─── FORUM / QUIZ FOOTER BAND ─── */
+  .forum-strip {
+    background: var(--parchment);
+    border: 1px solid var(--parchment-dk);
+    border-radius: 10px;
+    padding: 13px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .forum-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .forum-icon {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-dark), var(--gold-main));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(139,105,20,0.2);
+  }
+
+  .forum-text strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gold-dark);
+    display: block;
+  }
+
+  .forum-text span {
+    font-size: 10px;
+    color: var(--text-light);
+  }
+
+  /* ─── LIMITS BOX ─── */
+  .limits-box {
+    background: var(--parchment);
+    border: 1px dashed var(--parchment-dk);
+    border-radius: 8px;
+    padding: 15px 20px;
+  }
+
+  .limits-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-light);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .limit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-bottom: 7px;
+    font-size: 11.5px;
+    color: var(--text-mid);
+  }
+
+  .limit-num {
+    background: var(--gold-main);
+    color: var(--text-dark);
+    border-radius: 50%;
+    width: 18px; height: 18px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 9px;
+    font-weight: 900;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ─── DIVIDER ─── */
+  .divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+  }
+
+  /* ─── FOOTER ─── */
+  .footer {
+    background: var(--text-dark);
+    padding: 14px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-langs { display: flex; gap: 14px; }
+
+  .footer-lang {
+    display: flex; align-items: center; gap: 5px;
+    color: rgba(255,255,255,0.5); font-size: 10px;
+  }
+
+  .footer-lang strong { color: var(--gold-pale); }
+
+  .footer-actions { display: flex; gap: 10px; }
+
+  .footer-btn {
+    display: flex; align-items: center; gap: 5px;
+    padding: 7px 15px; border-radius: 20px;
+    font-size: 10px; font-weight: 700;
+    cursor: pointer; border: none;
+    font-family: 'Source Sans 3', sans-serif;
+  }
+
+  .footer-btn.primary { background: var(--gold-main); color: var(--text-dark); }
+  .footer-btn.outline {
+    background: transparent;
+    color: var(--gold-pale);
+    border: 1px solid var(--gold-light);
+  }
+
+  .footer-page { color: rgba(255,255,255,0.3); font-size: 10px; }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .page { box-shadow: none; border-radius: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="module-number">MODULE 1</div>
+    <div class="header-title">L'EMBAUCHE</div>
+    <div class="header-title-en">Recruitment &nbsp;·&nbsp; التوظيف</div>
+    <div class="header-subtitle">Sécuriser le recrutement dans un contexte de droit français · Cas AFRITECH</div>
+    <div class="lang-row">
+      <div class="lang-badge">🇫🇷 Français</div>
+      <div class="lang-badge">🇬🇧 English</div>
+      <div class="lang-badge">🇦🇪 العربية</div>
+    </div>
+    <div class="header-bar"></div>
+  </div>
+
+  <!-- SCENARIO BANNER -->
+  <div class="scenario-banner">
+    <div class="scenario-icon">📋</div>
+    <div class="scenario-text">
+      <strong>Cas pratique · AFRITECH France</strong> — Recrutement d'un Chef de projet · CDI vs CDD · DPAE · Période d'essai · Risque de requalification judiciaire
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <!-- INTRO : Déterminer + Formaliser -->
+    <div class="intro-row">
+      <div class="intro-card">
+        <div class="intro-card-icon">📁</div>
+        <div>
+          <div class="intro-card-title">Déterminer le besoin</div>
+          <div class="intro-card-sub">Choix du contrat adapté</div>
+          <span class="intro-card-ar">تحديد الحاجة · أختار المعقد الفاسب</span>
+        </div>
+      </div>
+      <div class="intro-card">
+        <div class="intro-card-icon">✉️</div>
+        <div>
+          <div class="intro-card-title">Formaliser l'engagement</div>
+          <div class="intro-card-sub">Valeur juridique de l'offre</div>
+          <span class="intro-card-ar">إضفاء الطلع رسمي على الالتزام</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- POINTS CLÉS GRID -->
+    <div class="key-points-grid">
+      <div class="kp-header">
+        <span class="kp-header-label">Points Clés</span>
+        <span class="kp-header-label-ar">النفاط الأسبية</span>
+      </div>
+      <div class="kp-item">
+        <div class="kp-icon">📝</div>
+        <div class="kp-text">
+          <div class="kp-label">DPAE</div>
+          <div class="kp-sub">Déclaration préalable à l'embauche<br>Pre-employment declaration</div>
+          <span class="kp-sub-ar">التصريح المسبق بالتوظيف</span>
+        </div>
+      </div>
+      <div class="kp-item">
+        <div class="kp-icon">⏱️</div>
+        <div class="kp-text">
+          <div class="kp-label">Le contrat</div>
+          <div class="kp-sub">Clauses essentielles<br>Employment Contract</div>
+          <span class="kp-sub-ar">عقد العمل العمل (النود الأساسية)</span>
+        </div>
+      </div>
+      <div class="kp-item">
+        <div class="kp-icon">⚠️</div>
+        <div class="kp-text">
+          <div class="kp-label">Période d'essai</div>
+          <div class="kp-sub">Durée &amp; renouvellement<br>Duration &amp; renewal</div>
+          <span class="kp-sub-ar">فقرة التحرية والتجديد</span>
+        </div>
+      </div>
+      <div class="kp-item">
+        <div class="kp-icon">✅</div>
+        <div class="kp-text">
+          <div class="kp-label">Vigilance</div>
+          <div class="kp-sub">Risque juridique · Compliance<br>Legal risk</div>
+          <span class="kp-sub-ar">الأمنتل (المحاطر القانونية)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- SECTION 1 -->
+    <div>
+      <div class="section-header">
+        <div class="section-number">1</div>
+        <div class="section-title">Réponse synthétique</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="risk-tag">⚠ Risque de requalification judiciaire</div>
+        <div class="answer-verdict">Recommandation : CDI · Formalisme strict · Anticipation des risques contentieux</div>
+        <p>
+          L'embauche d'un chef de projet par AFRITECH en France doit prioritairement s'effectuer en <strong>CDI</strong>, forme normale de la relation de travail. Le recours au CDD est une exception strictement encadrée : son non-respect expose l'entreprise à une <strong>requalification judiciaire et à des sanctions pénales</strong>. La sécurisation de l'embauche repose sur l'anticipation des formalités (DPAE) et la précision rédactionnelle des clauses (période d'essai, fonctions, mobilité).
+        </p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- SECTION 2 -->
+    <div>
+      <div class="section-header">
+        <div class="section-number">2</div>
+        <div class="section-title">Raisonnement détaillé · 4 axes d'analyse</div>
+      </div>
+
+      <div class="analysis-grid">
+
+        <div class="analysis-card ok">
+          <div class="card-num">01</div>
+          <div class="card-title">Choix de la forme contractuelle</div>
+          <div class="card-body">
+            Le droit français impose le <strong>CDI pour tout emploi lié à l'activité normale et permanente</strong> de l'entreprise. Pour AFRITECH, le gain d'un nouveau marché suggère un besoin structurel. Le CDD ne peut être utilisé que pour une "tâche précise et temporaire" — si le besoin est lié à l'activité normale, même fluctuante, le CDI s'impose.
+            <br><span class="cite-tag">Art. L1221-2 · Art. L1242-2 · Cass. soc. n° 18-10.859</span>
+          </div>
+        </div>
+
+        <div class="analysis-card info">
+          <div class="card-num">02</div>
+          <div class="card-title">Application du droit français</div>
+          <div class="card-body">
+            Dès lors que le salarié est recruté par une <strong>entité française pour travailler en France</strong>, le droit français s'applique de plein droit, nonobstant d'éventuelles missions internationales ponctuelles. Aucune clause contractuelle ne peut y déroger pour les périodes d'exécution sur le territoire national.
+            <br><span class="cite-tag">Cass. soc. n° 23-12.828 (oct. 2024)</span>
+          </div>
+        </div>
+
+        <div class="analysis-card">
+          <div class="card-num">03</div>
+          <div class="card-title">Sécurisation par le formalisme</div>
+          <div class="card-body">
+            <strong>DPAE :</strong> Obligation d'ordre public. Son absence peut entraîner une condamnation pour travail dissimulé (CA Pau n° 21/01823).<br><br>
+            <strong>Période d'essai :</strong> Elle ne se présume pas — doit être stipulée expressément par écrit. Pour un cadre, elle est de <strong>4 mois maximum</strong>, renouvelable une fois si un accord de branche le prévoit.
+            <br><span class="cite-tag">Art. L1221-19 · Art. L1221-23</span>
+          </div>
+        </div>
+
+        <div class="analysis-card danger">
+          <div class="card-num">04</div>
+          <div class="card-title">Risques de requalification · CDD</div>
+          <div class="card-body">
+            Un CDD sans <strong>motif précis écrit</strong> ou utilisé pour pourvoir un emploi permanent est "réputé à durée indéterminée" de plein droit. L'indemnité minimale de requalification est d'<strong>un mois de salaire</strong>, cumulable avec des indemnités de licenciement si le contrat est rompu. La jurisprudence est constante et sévère.
+            <br><span class="cite-tag">Art. L1242-12 · Art. L1245-1 · Art. L1245-2 · Cass. soc. n° 10-15.756</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- VIGILANCE -->
+    <div>
+      <div class="section-header">
+        <div class="section-number alert-num">!</div>
+        <div class="section-title alert-title">Points d'attention</div>
+      </div>
+
+      <div class="attention-grid">
+        <div class="attention-card danger">
+          <div class="attention-title">⚠️ Clause de fonctions évolutives</div>
+          <p>Insérer une <strong>clause de fonctions évolutives</strong> dans le contrat pour permettre l'adaptation des missions du chef de projet sans constituer une modification du contrat nécessitant un avenant. Rédaction rigoureuse indispensable.</p>
+          <span class="cite">Cass. soc. n° 20-11.756</span>
+        </div>
+        <div class="attention-card warning">
+          <div class="attention-title">📋 Convention Collective applicable</div>
+          <p>Toujours vérifier la <strong>Convention Collective Nationale (CCN)</strong> applicable à AFRITECH pour connaître les durées de préavis, les minima salariaux et les éventuelles primes obligatoires. Elle peut modifier les durées de période d'essai.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- SECTION 3 -->
+    <div>
+      <div class="section-header">
+        <div class="section-number">3</div>
+        <div class="section-title">Fondements juridiques</div>
+      </div>
+
+      <table class="legal-table">
+        <thead>
+          <tr>
+            <th>Source</th>
+            <th>Contenu</th>
+            <th>Application AFRITECH</th>
+            <th>Réf.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="source-cell">C. trav., art. L1221-2</td>
+            <td>Le CDI est la forme normale et générale de la relation de travail.</td>
+            <td>Justifie le choix du CDI pour le chef de projet AFRITECH en France.</td>
+            <td><a class="link-btn" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071087" target="_blank">↗ Legifrance</a></td>
+          </tr>
+          <tr>
+            <td class="source-cell">C. trav., art. L1242-1</td>
+            <td>Le CDD ne peut pourvoir durablement un emploi lié à l'activité normale de l'entreprise.</td>
+            <td>Limite le recours au CDD si le marché remporté est pérenne.</td>
+            <td><a class="link-btn" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901194" target="_blank">↗ Legifrance</a></td>
+          </tr>
+          <tr>
+            <td class="source-cell">Cass. soc., 9 oct. 2024<br>n° 23-12.828</td>
+            <td>Application du droit français pour un recrutement en France par une société française.</td>
+            <td>Confirme la compétence du droit français pour AFRITECH, même avec des missions à l'étranger.</td>
+            <td><a class="link-btn" href="https://www.legifrance.gouv.fr/juri/id/JURITEXT000050384429" target="_blank">↗ Legifrance</a></td>
+          </tr>
+          <tr>
+            <td class="source-cell">C. trav., art. L1221-10</td>
+            <td>L'embauche doit être précédée d'une déclaration nominative (DPAE).</td>
+            <td>Formalité impérative avant la prise de poste du chef de projet.</td>
+            <td><a class="link-btn" href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900849" target="_blank">↗ Legifrance</a></td>
+          </tr>
+          <tr>
+            <td class="source-cell">Cass. soc., 19 janv. 2012<br>n° 10-15.756</td>
+            <td>Un motif de CDD trop vague entraîne la requalification en CDI.</td>
+            <td>Oblige AFRITECH à une précision extrême si un CDD est choisi.</td>
+            <td><a class="link-btn" href="https://www.legifrance.gouv.fr/juri/id/JURITEXT000025189453" target="_blank">↗ Legifrance</a></td>
+          </tr>
+          <tr>
+            <td class="source-cell">BOSS · Assiette générale</td>
+            <td>L'absence de DPAE constitue un délit de travail dissimulé.</td>
+            <td>Alerte sur le risque pénal et financier lié aux oublis administratifs.</td>
+            <td><a class="link-btn" href="https://boss.gouv.fr/portail/accueil/regles-dassujettissement/assiette-generale.html" target="_blank">↗ BOSS</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- SECTION 4 -->
+    <div>
+      <div class="section-header">
+        <div class="section-number">4</div>
+        <div class="section-title">Conseils pratiques</div>
+      </div>
+
+      <div class="practical-grid">
+
+        <div class="practical-card primary">
+          <div class="pcard-header">
+            <div class="pcard-icon">👤</div>
+            <div class="pcard-title">Pour le Manager AFRITECH</div>
+          </div>
+          <div class="action-item">
+            <div class="action-dot"></div>
+            <span><strong style="color:var(--gold-pale)">Action immédiate :</strong> Réaliser la DPAE auprès de l'URSSAF <em>avant</em> l'arrivée du salarié — obligation d'ordre public sans délai de régularisation.</span>
+          </div>
+          <div class="action-item">
+            <div class="action-dot"></div>
+            <span><strong style="color:var(--gold-pale)">Rédaction :</strong> Stipuler expressément la période d'essai dans le contrat écrit (4 mois pour un cadre). Sans écrit, l'essai n'existe pas juridiquement.</span>
+          </div>
+          <div class="action-item">
+            <div class="action-dot"></div>
+            <span><strong style="color:var(--gold-pale)">Flexibilité :</strong> Insérer une clause de fonctions évolutives pour permettre l'adaptation des missions sans modifier le contrat.</span>
+          </div>
+          <div class="action-item">
+            <div class="action-dot"></div>
+            <span><strong style="color:var(--gold-pale)">CCN :</strong> Vérifier la Convention Collective applicable pour les durées de préavis et les minima salariaux obligatoires.</span>
+          </div>
+        </div>
+
+        <div class="practical-card secondary">
+          <div class="pcard-header">
+            <div class="pcard-icon">⚖️</div>
+            <div class="pcard-title">Risque contentieux · Chiffrage</div>
+          </div>
+          <div class="action-item">
+            <div class="action-dot"></div>
+            <span>En cas de requalification d'un CDD en CDI : indemnité minimale d'<strong>un mois de salaire</strong>, cumulable avec les indemnités de licenciement si rupture ultérieure.</span>
+          </div>
+          <div class="action-item">
+            <div class="action-dot"></div>
+            <span>Absence de DPAE : risque de <strong>condamnation pénale</strong> pour travail dissimulé + redressement URSSAF + majorations de cotisations.</span>
+          </div>
+          <div class="action-item">
+            <div class="action-dot"></div>
+            <span>Période d'essai non écrite : <strong>rupture assimilée à un licenciement sans cause réelle et sérieuse</strong> dès le premier jour de présence.</span>
+          </div>
+          <div class="action-item">
+            <div class="action-dot"></div>
+            <span>CDD pour emploi permanent : <strong>requalification de plein droit</strong> sans possibilité pour l'employeur de prouver le contraire.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FORUM / QUIZ -->
+    <div class="forum-strip">
+      <div class="forum-item">
+        <div class="forum-icon">💬</div>
+        <div class="forum-text">
+          <strong>Forum · Discuss a practical case</strong>
+          <span>Démarrer la discussion · الوحدة 1</span>
+        </div>
+      </div>
+      <div class="forum-item">
+        <div class="forum-icon">✅</div>
+        <div class="forum-text">
+          <strong>Démarrer le quiz | Start the Quiz</strong>
+          <span>إبدأ الاختبر (الوحدة 1) · Module 1</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIMITS -->
+    <div class="limits-box">
+      <div class="limits-title">📌 Limites de l'analyse &amp; Questions complémentaires</div>
+      <div class="limit-item">
+        <div class="limit-num">1</div>
+        <span>L'analyse dépend de la <strong>Convention Collective Nationale (CCN)</strong> applicable à AFRITECH (non fournie), qui peut modifier les durées de période d'essai ou prévoir des primes obligatoires.</span>
+      </div>
+      <div class="limit-item">
+        <div class="limit-num">2</div>
+        <span>Le caractère <strong>"temporaire" du marché remporté</strong> n'est pas détaillé — s'il s'agit d'une mission de 6 mois non renouvelable, le CDD pour accroissement temporaire d'activité pourrait être rediscuté.</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-langs">
+      <div class="footer-lang">🇫🇷 <strong>FR</strong> Transcription du cours</div>
+      <div class="footer-lang">🇬🇧 <strong>EN</strong> Course transcript</div>
+      <div class="footer-lang">🇦🇪 <strong>AR</strong> النسخة الدربية</div>
+    </div>
+    <div class="footer-actions">
+      <button class="footer-btn outline">💬 Forum · Cas pratique</button>
+      <button class="footer-btn primary">✅ Démarrer le quiz →</button>
+    </div>
+    <div class="footer-page">Module 1 · Cas AFRITECH France</div>
+  </div>
+
+</div>
+
+</body>
+</html>
